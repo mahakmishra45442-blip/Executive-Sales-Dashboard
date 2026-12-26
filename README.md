@@ -63,11 +63,15 @@ The dataset contains the following attributes:
 ### Key DAX Measures
 
 | Measure | Purpose |
-|--||--|
+
 | Total Revenue | Calculates overall sales revenue |
+
 | Total Gross Profit | Calculates overall gross profit |
+
 | Gross Margin | Calculates the ratio of gross profit to revenue |
+
 | Total Quantity | Calculates total units sold |
+
 | Total Orders | Counts distinct order IDs |
 
 ## 6. Key Visualizations
