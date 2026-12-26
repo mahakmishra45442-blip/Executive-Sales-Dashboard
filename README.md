@@ -28,6 +28,7 @@ The project uses an Excel-based sales dataset named `Sales_Data.xlsx`.
 The dataset contains the following attributes:
 
 | Column Name | Description |
+|--||--|
 | ID | Unique order identifier |
 | Order Date | Date of the order |
 | Region | Geographical sales region |
@@ -62,6 +63,7 @@ The dataset contains the following attributes:
 ### Key DAX Measures
 
 | Measure | Purpose |
+|--||--|
 | Total Revenue | Calculates overall sales revenue |
 | Total Gross Profit | Calculates overall gross profit |
 | Gross Margin | Calculates the ratio of gross profit to revenue |
