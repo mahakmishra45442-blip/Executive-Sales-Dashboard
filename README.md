@@ -30,20 +30,35 @@ The dataset contains the following attributes:
 | Column Name | Description |
 
 | ID |        | Unique order identifier |
+
 | Order Date | | Date of the order |
+
 | Region |    | Geographical sales region |
+
 | Country | Country of sale |
+
 | Sales Channel | Mode of sales |
+
 | Customer Type | Classification of customers |
+
 | Product Category | Category of the product |
+
 | Product | Product name |
+
 | Units Sold | Number of units sold |
+
 | Unit Price | Selling price per unit |
+
 | Discount % | Discount percentage |
+
 | Unit Cost | Cost per unit |
+
 | Revenue | Total sales revenue |
+
 | COGS | Cost of goods sold |
+
 | Gross Profit | Profit after deducting COGS |
+
 | Gross Margin % | Profitability percentage |
 
 ## 5. Features and Highlights
