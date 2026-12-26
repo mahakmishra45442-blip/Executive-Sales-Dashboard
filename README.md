@@ -28,10 +28,10 @@ The project uses an Excel-based sales dataset named `Sales_Data.xlsx`.
 The dataset contains the following attributes:
 
 | Column Name | Description |
-|--||--|
-| ID | Unique order identifier |
-| Order Date | Date of the order |
-| Region | Geographical sales region |
+
+| ID |        | Unique order identifier |
+| Order Date | | Date of the order |
+| Region |    | Geographical sales region |
 | Country | Country of sale |
 | Sales Channel | Mode of sales |
 | Customer Type | Classification of customers |
